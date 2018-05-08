@@ -12,6 +12,7 @@ Directory structure is laid out according to the Apache Maven standard layout.
 https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html
 
 **Understanding ABCjs plugin**
+
 This webpage is the only way you can do it...
 https://configurator.abcjs.net/visual
 
